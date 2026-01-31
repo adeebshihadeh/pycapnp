@@ -53,3 +53,5 @@ example
 
 # capnp files
 *.capnp
+
+/.context/
